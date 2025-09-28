@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Califica Rufino</title>
+  <style>
+    /* ====== ESTILOS GENERALES ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ====== NAVBAR ====== */
+    header {
+      width: 100%;
+      background: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+
+    header .logo-text {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #ff3333;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ff3333;
+    }
+
+    /* ====== HERO ====== */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero img {
+      max-width: 300px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #ff3333;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #ff0000;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #cc0000;
+    }
+
+    /* ====== SECCIONES ====== */
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #ff3333;
+      font-size: 2rem;
+    }
+
+    section p {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <header>
+    <div class="logo-text">Califica Rufino</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="inicio">
+    <img src="ChatGPT Image 28 sept 2025, 16_26_04.png" alt="Califica Rufino">
+    <h1>Bienvenido a Califica Rufino</h1>
+    <p>La plataforma donde la comunidad Rufino crece, aprende y comparte en un solo lugar.</p>
+    <button class="btn">Comenzar</button>
+  </section>
+
+  <!-- ====== SOBRE NOSOTROS ====== -->
+  <section id="sobre">
+    <h2>Sobre nosotros</h2>
+    <p>
+      Califica Rufino es un espacio creado para fortalecer el aprendizaje y la interacción
+      de estudiantes, docentes y familias. Aquí podrás encontrar herramientas, calificaciones 
+      y recursos para tu desarrollo académico.
+    </p>
+  </section>
+
+  <!-- ====== SERVICIOS ====== -->
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p>
+      Ofrecemos seguimiento académico, recursos educativos digitales y un entorno de
+      comunicación que conecta a toda la comunidad educativa.
+    </p>
+  </section>
+
+  <!-- ====== CONTACTO ====== -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>
+      📧 Correo: contacto@calificarufino.edu.co <br>
+      📍 Dirección: Colegio Rufino José Cuervo I.E.D. <br>
+      ☎ Teléfono: +57 000 000 0000
+    </p>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>&copy; 2025 Califica Rufino - Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
